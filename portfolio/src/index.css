@@ -490,6 +490,10 @@ section {
   transform: translateY(-1px);
 }
 
+.form-honey {
+  display: none;
+}
+
 /* SCROLL ANIMATIONS */
 [data-reveal] {
   opacity: 0;
